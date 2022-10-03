@@ -75,3 +75,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Split the state reset so the cost is paid once instead of once per page.
 - Rework the dependency version so the error survives the round trip instead of being flattened.
 - Refactor the cache key so the old behaviour stays reachable behind the same flag.
+
+### 2022-10-03
+- Refactor the null check so the narrow case stops going through the wide path.
