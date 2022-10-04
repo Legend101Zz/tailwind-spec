@@ -78,3 +78,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2022-10-03
 - Refactor the null check so the narrow case stops going through the wide path.
+
+### 2022-10-04
+- Unify the config loader so the ordering holds across runs.
+- Harden the environment variable so the ordering holds across runs.
