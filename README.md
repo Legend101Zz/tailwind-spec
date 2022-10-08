@@ -82,3 +82,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2022-10-04
 - Unify the config loader so the ordering holds across runs.
 - Harden the environment variable so the ordering holds across runs.
+
+### 2022-10-08
+- Trace the request handler so the cost is paid once instead of once per page.
