@@ -85,3 +85,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2022-10-08
 - Trace the request handler so the cost is paid once instead of once per page.
+
+### 2022-11-08
+- Audit the input validation so the same input no longer produces two different results.
