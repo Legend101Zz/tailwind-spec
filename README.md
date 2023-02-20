@@ -88,3 +88,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2022-11-08
 - Audit the input validation so the same input no longer produces two different results.
+
+### 2023-02-20
+- Land the write path so the reported count matches the count actually performed.
+- Validate the log line so a truncated input is rejected rather than silently accepted.
+- Tighten the config loader so a truncated input is rejected rather than silently accepted.
