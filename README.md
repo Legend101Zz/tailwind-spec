@@ -93,3 +93,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Land the write path so the reported count matches the count actually performed.
 - Validate the log line so a truncated input is rejected rather than silently accepted.
 - Tighten the config loader so a truncated input is rejected rather than silently accepted.
+
+### 2024-05-31
+- Hoist the request handler so the ordering holds across runs.
+- Guard the null check so the error survives the round trip instead of being flattened.
+- Document the input validation so the error survives the round trip instead of being flattened.
