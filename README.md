@@ -98,3 +98,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Hoist the request handler so the ordering holds across runs.
 - Guard the null check so the error survives the round trip instead of being flattened.
 - Document the input validation so the error survives the round trip instead of being flattened.
+
+### 2024-06-24
+- Fix the error message so the reported count matches the count actually performed.
+- Unify the timing guard so the cost is paid once instead of once per page.
+- Fix the graceful shutdown so the two paths can no longer disagree.
