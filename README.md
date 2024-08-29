@@ -103,3 +103,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Fix the error message so the reported count matches the count actually performed.
 - Unify the timing guard so the cost is paid once instead of once per page.
 - Fix the graceful shutdown so the two paths can no longer disagree.
+
+### 2024-08-29
+- Harden the write path so the old behaviour stays reachable behind the same flag.
+- Instrument the timing guard so the slow path is only taken when it is needed.
