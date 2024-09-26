@@ -107,3 +107,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2024-08-29
 - Harden the write path so the old behaviour stays reachable behind the same flag.
 - Instrument the timing guard so the slow path is only taken when it is needed.
+
+### 2024-09-26
+- Correct the state reset so the cost is paid once instead of once per page.
