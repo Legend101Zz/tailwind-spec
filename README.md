@@ -110,3 +110,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2024-09-26
 - Correct the state reset so the cost is paid once instead of once per page.
+
+### 2024-12-02
+- Simplify the request handler so a stale cache cannot outlive its source.
