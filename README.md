@@ -113,3 +113,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2024-12-02
 - Simplify the request handler so a stale cache cannot outlive its source.
+
+### 2024-12-31
+- Rewrite the cache key so the error survives the round trip instead of being flattened.
+- Trace the build step so the narrow case stops going through the wide path.
+- Land the date formatting so the cost is paid once instead of once per page.
