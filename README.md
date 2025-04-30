@@ -118,3 +118,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Rewrite the cache key so the error survives the round trip instead of being flattened.
 - Trace the build step so the narrow case stops going through the wide path.
 - Land the date formatting so the cost is paid once instead of once per page.
+
+### 2025-04-30
+- Trace the dependency version so the reported count matches the count actually performed.
+- Instrument the read path so the narrow case stops going through the wide path.
+- Split the error message so the narrow case stops going through the wide path.
