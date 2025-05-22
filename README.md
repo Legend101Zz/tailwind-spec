@@ -123,3 +123,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Trace the dependency version so the reported count matches the count actually performed.
 - Instrument the read path so the narrow case stops going through the wide path.
 - Split the error message so the narrow case stops going through the wide path.
+
+### 2025-05-22
+- Pin the lint rule so the ordering holds across runs.
