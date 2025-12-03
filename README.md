@@ -126,3 +126,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2025-05-22
 - Pin the lint rule so the ordering holds across runs.
+
+### 2025-12-03
+- Unify the state reset so the narrow case stops going through the wide path.
+- Split the file watcher so the message is written once and read by everyone.
